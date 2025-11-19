@@ -1,0 +1,188 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    margin: 0;
+    font-family:'Courier New', Courier, monospace;
+    background: linear-gradient(350deg, #0c32db, #d72edd);
+}
+
+h1{
+    color: #f1f1f1;
+    text-shadow: black;
+    margin-bottom: 20;
+}
+
+.container{
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 10px;
+    border-radius: 15px;
+    border: none;
+    box-shadow: black;
+    background: #f1f1f1;
+}
+
+textarea{
+    min-height: 60px;
+    resize: vertical;
+}
+
+button{
+    align-self:flex-end;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.5s ease;
+}
+
+button:hover{
+    transform: scale(1) rotate(10deg);
+}
+
+ul{
+    width: 100%;
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;    
+}
+
+li{
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto 10px auto;
+    border-radius: 15px;
+    background: #f1f1f1;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);;
+}
+
+.accordion-header{
+    padding: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    background: #06b6db;
+    color: #f1f1f1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.accordion-content{
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+    padding: 0 10px;
+}
+
+.accordion-content.open{
+    max-height: 300px;
+    padding: 12px;
+}
+
+.task-buttons{
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+ion-icon{
+    font-size: 25px;
+    padding: 0.5rem;
+    background-color: #06b6db;
+    color: #f1f1f1;
+    border-radius: 50%;
+}
+
+.check{
+    background: #10b981;
+}
+
+.modify{
+    background: #f59e0b;
+}
+
+.delete{
+    background: #ef4444;
+}
+
+.accordion-header.completed{
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+
+@media  screen and ( max-width: 760px)  {
+    .container{
+         max-width: 80%;
+    }
+
+    ul li{
+    max-width: 80%;
+    
+    }
+
+     input, textarea {
+        font-size: 14px;
+        max-width: 95%;
+    }
+    
+    ion-icon {
+        font-size: 22px;
+        padding: 4px;
+    }
+    
+    .accordion-header {
+        font-size: 14px;
+        padding: 10px;
+    }
+    
+    .accordion-content.open {
+        font-size: 14px;
+    }
+    
+}
+
+@media  screen and ( max-width: 960px)  {
+    .container{
+         max-width: 80%;
+    }
+
+    ul li{
+    max-width: 80%;
+    
+    }
+
+     input, textarea {
+        font-size: 20px;
+        max-width: 97%;
+    }
+    
+    ion-icon {
+        font-size: 30px;
+        padding: 4px;
+    }
+    
+    .accordion-header {
+        font-size: 20px;
+        padding: 10px;
+    }
+    
+    .accordion-content.open {
+        font-size: 20px;
+    }
+    
+}
